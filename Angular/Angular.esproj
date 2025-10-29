@@ -7,4 +7,17 @@
     <!-- Folder where production build objects will be placed -->
     <BuildOutputFolder>$(MSBuildProjectDirectory)\dist\Angular\</BuildOutputFolder>
   </PropertyGroup>
+  <ItemGroup>
+    <None Remove="src\app\NewFolder1\**" />
+    <None Remove="src\app\NewFolder2\**" />
+    <None Remove="src\app\NewFolder3\**" />
+    <None Remove="src\app\NewFolder\**" />
+    <TypeScriptConfiguration Remove="src\app\NewFolder1\**" />
+    <TypeScriptConfiguration Remove="src\app\NewFolder2\**" />
+    <TypeScriptConfiguration Remove="src\app\NewFolder3\**" />
+    <TypeScriptConfiguration Remove="src\app\NewFolder\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="src\NewFolder\" />
+  </ItemGroup>
 </Project>
